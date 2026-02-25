@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Noor Qaderi Group</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Font Awesome for icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="product.css" type="text/css" />
+    <style></style>
+  </head>
+  <body>
+    <!-- Top Navbar -->
+    <nav class="top-navbar">
+      <button
+        class="sidebar-toggle"
+        id="openSidebar"
+        title="Open menu"
+        aria-label="Open menu"
+      >
+        <i class="fas fa-bars"></i>
+      </button>
+      <a class="navbar-brand" href="#"> Noor Qaderi Group</a>
+      <div class="search-container">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Search..."
+          aria-label="Search"
+        />
+        <button class="btn btn-search" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Green overlay for rest of page -->
+    <div class="overlay" id="overlay"></div>
+    <!-- Sidebar -->
+    <!-- Overlay, now starts below navbar -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar, now starts below navbar -->
+    <nav class="sidebar" id="sidebarNav">
+      <button class="close-btn" id="closeSidebar">
+        <i class="fas fa-times"></i>
+      </button>
+      <div>
+        <div class="sidebar-list-group">
+          <a href="index.html" class="sidebar-link">Home</a>
+          <a href="mystory.html" class="sidebar-link">Our Story</a>
+          <a href="faq.html" class="sidebar-link">FAQs</a>
+          <a href="about.html" class="sidebar-link">About Us </a>
+          <a href="contact.html" class="sidebar-link">Contact Us</a>
+          <a href="product.html" class="sidebar-link active">Products</a>
+        </div>
+        <div class="sidebar-social">
+          <a href="https://www.instagram.com" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.facebook.com" target="_blank"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="https://www.twitter.com" target="_blank"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.youtube.com" target="_blank"
+            ><i class="fab fa-youtube"></i
+          ></a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="our-story-hero">
+      <div class="container">
+        <h1>Our Beverages</h1>
+        <p>
+          Explore our refreshing range of premium drinks crafted with quality
+          and passion.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container py-5">
+        <!-- CATEGORY: POMEGRANATE DRINKS -->
+        <h2 class="category-title">Pomegranate Drinks</h2>
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/p_noori_1.5L.png"
+                class="w-100"
+                alt=""
+              />
+              <p class="product-title">Noori Pomegranate Juice 1.5 Ltr PET</p>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/p_noori_0.5L.png"
+                class="w-100"
+                alt=""
+              />
+              <p class="product-title">Noori Pomegranate Juice 250ml PET</p>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/parmida-pome-large.png"
+                class="w-100"
+                alt=""
+              />
+              <p class="product-title">Parmida Pomegranate Juice 1.5 Ltr PET</p>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/parmida-pom-small.png"
+                class="w-100"
+                alt=""
+              />
+              <p class="product-title">Parmida Pomegranate Juice 250ml PET</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: MINERAL WATER -->
+        <h2 class="category-title mt-5">Mineral Water</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/noori_water_1.5L.png"
+              />
+              <p class="product-title">Mineral Water 1.5 Ltr PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/noori_water_0.5L.png"
+              />
+              <p class="product-title">Mineral Water 0.5 Ltr PET</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: ENERGY DRINKS -->
+        <h2 class="category-title mt-5">Energy Drinks</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/max_pow.png"
+              />
+              <p class="product-title">Max Power Energy Drink 200ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/red_energy.png"
+              />
+              <p class="product-title">Noori Energy Drink 200ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/x_charge.png"
+              />
+              <p class="product-title">X Charge Energy Drink 250ml CAN</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: COLA DRINKS -->
+        <h2 class="category-title mt-5">Cola Drinks</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/dream-cola.png"
+              />
+              <p class="product-title">Dream Cola 250ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/dream-orange.png"
+              />
+              <p class="product-title">Dream Orange 250ml PET</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: FRUIT JUICE DRINKS -->
+        <h2 class="category-title mt-5">Fruit Juice Drinks</h2>
+        <div class="row g-4">
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/noori_mango.png"
+              />
+              <p class="product-title">Noori Mango 250ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/apple_0.5L.png"
+              />
+              <p class="product-title">Noori Apple Juice 250ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/cherry.png"
+              />
+              <p class="product-title">Noori Cherry Juice 250ml PET</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="product-card p-3">
+              <img
+                src="https://noorqaderi.com/assets/products_stand/parmida_mango.png"
+              />
+              <p class="product-title">Parmida Mango Juice 300ml PET</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top"></div>
+
+      <div class="footer-content">
+        <h2>Noor Qaderi Group</h2>
+
+        <div class="footer-links">
+          <div class="left-links">
+            <a href="product.html">Products</a>
+            <a href="mystory.html">Our Story</a>
+          </div>
+
+          <div class="left-links">
+            <a href="faq.html">FAQs</a>
+            <a href="#">Our Commitment</a>
+          </div>
+
+          <div class="right-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Careers</a>
+          </div>
+
+          <div class="right-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Global Languages</a>
+            <a href="#">Cookie Preferences</a>
+          </div>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://www.instagram.com/yourusername" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.facebook.com/yourusername" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.twitter.com/yourusername" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com/channel/yourchannelid" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+        
+
+        <p class="copyright">
+          © 2025 NOORI PRODUCTS, INC. ALL RIGHTS RESERVED.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const openBtn = document.getElementById("openSidebar");
+      const closeBtn = document.getElementById("closeSidebar");
+      const sidebar = document.getElementById("sidebarNav");
+      const overlay = document.getElementById("overlay");
+
+      openBtn.onclick = function () {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        document.body.style.overflow = "hidden";
+      };
+      closeBtn.onclick = function () {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        document.body.style.overflow = "";
+      };
+      overlay.onclick = function () {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        document.body.style.overflow = "";
+      };
+
+      const sidebarLinks = document.querySelectorAll(".sidebar-link");
+
+      sidebarLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          // حذف کلاس active از همه لینک‌ها
+          sidebarLinks.forEach((l) => l.classList.remove("active"));
+
+          // اضافه کردن کلاس active به لینک کلیک شده
+          this.classList.add("active");
+
+          // در صورت نیاز، اینجا می‌توانید بقیه رفتار مثل بستن سایدبار را هم اضافه کنید.
+        });
+      });
+
+      // باز و بسته شدن منوی همبرگر به صورت toggle
+      openBtn.onclick = function () {
+        if (sidebar.classList.contains("active")) {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+          document.body.style.overflow = "";
+        } else {
+          sidebar.classList.add("active");
+          overlay.classList.add("active");
+          document.body.style.overflow = "hidden";
+        }
+      };
+
+      // بستن سایدبار هنگام کلیک روی لینک‌ها
+      sidebarLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          sidebar.classList.remove("active");
+          overlay.classList.remove("active");
+          document.body.style.overflow = "";
+
+          sidebarLinks.forEach((l) => l.classList.remove("active"));
+          this.classList.add("active");
+        });
+      });
+    </script>
+  </body>
+</html>
